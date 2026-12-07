@@ -32,6 +32,9 @@ const tharun99856: Developer = {
   currently: "building in public",
   stack:     ["Python", "TypeScript", "JavaScript", "HTML", "TeX", "CSS"],
   mantra:    "Make useful things, then make them delightful 🚀",
+  portfolio: "https://portfolio-tharun-gray.vercel.app",
+  edcore:    "https://edcore.tech (220+ users)",
+  research:  "5 papers on LLM evaluation & behavioral AI",
 };
 ```
 
@@ -44,6 +47,11 @@ const tharun99856: Developer = {
 
 > Building Edcore | IIT Roorkee EE '27
 > Full-Stack Developer • Product Builder • AI Workflows
+>
+> 🌐 **[Portfolio](https://portfolio-tharun-gray.vercel.app)** - 10+ projects, 5 research papers  
+> 🚀 **[Edcore](https://edcore.tech)** - Education platform, 220+ users  
+> 📄 **[Research](https://portfolio-tharun-gray.vercel.app/research)** - LLM evaluation & behavioral AI  
+> 📝 **[Articles](https://portfolio-tharun-gray.vercel.app/articles)** - LinkedIn posts & insights
 >
 > **Collaborations welcome when they are meaningful 🤝**
 
