@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" width="1000" height="120" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+<defs>
+<filter id="bz" x="-20%" y="-80%" width="140%" height="260%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="43" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="0" xChannelSelector="R" yChannelSelector="G"><animate attributeName="scale" values="120;0;0;120" keyTimes="0;0.12;0.9;1" dur="12s" begin="4.199999999999999s" repeatCount="indefinite" calcMode="spline" keySplines="0.15 0.85 0.3 1;0 0 1 1;0.7 0 0.85 0.15"/></feDisplacementMap></filter>
+<filter id="bg" x="-20%" y="-80%" width="140%" height="260%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.95" numOctaves="2" seed="63" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="0" xChannelSelector="R" yChannelSelector="G"><animate attributeName="scale" values="240;0;0;240" keyTimes="0;0.12;0.9;1" dur="12s" begin="4.199999999999999s" repeatCount="indefinite" calcMode="spline" keySplines="0.15 0.85 0.3 1;0 0 1 1;0.7 0 0.85 0.15"/></feDisplacementMap></filter>
+<linearGradient id="comet" x1="0" x2="1"><stop offset="0" stop-color="#7FD0E0" stop-opacity="0"/><stop offset="1" stop-color="#7FD0E0"/></linearGradient>
+</defs>
+<rect x="0" y="17" width="12" height="12" fill="#7FD0E0"/>
+<text x="22" y="28" font-size="13" letter-spacing="3"><tspan fill="#7FD0E0" font-weight="700">04</tspan><tspan fill="#8B949E"> / 04</tspan></text>
+<g filter="url(#bg)" fill="#7FD0E0" opacity="0" transform="translate(-3 2)"><text x="0" y="84" font-size="44" font-weight="700" letter-spacing="2">ENGINEERING</text><animate attributeName="opacity" values="0;0.9;0;0;0.9;0" keyTimes="0.000;0.042;0.120;0.900;0.960;1.000" dur="12s" begin="4.199999999999999s" repeatCount="indefinite"/></g>
+<g filter="url(#bz)" fill="#E6EDF3"><text x="0" y="84" font-size="44" font-weight="700" letter-spacing="2">ENGINEERING</text><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.096;0.9;1" dur="12s" begin="4.199999999999999s" repeatCount="indefinite"/></g>
+<text x="1000" y="82" fill="#8B949E" font-size="13" letter-spacing="2" text-anchor="end">COMPILERS, DNA STORAGE AND FULL-STACK SYSTEMS</text>
+<rect x="0" y="104" width="1000" height="1" fill="#21262D"/>
+<rect x="0" y="103" width="48" height="3" fill="#7FD0E0"/>
+<rect x="-220" y="103" width="220" height="3" fill="url(#comet)">
+<animate attributeName="x" values="-220;-220;1000" keyTimes="0;0.35;1" dur="5s" begin="4.199999999999999s" repeatCount="indefinite"/></rect>
+</svg>

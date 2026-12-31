@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 224" width="460" height="224" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+<defs>
+<clipPath id="k"><rect width="460" height="224" rx="14"/></clipPath><linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#5B4BD6" stop-opacity="0"/><stop offset=".5" stop-color="#5B4BD6" stop-opacity="0.16"/><stop offset="1" stop-color="#5B4BD6" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#k)">
+<rect width="460" height="224" fill="#F6F8FA"/>
+<rect x="-260" y="-30" width="200" height="290" fill="url(#sw)" transform="skewX(-18)">
+<animate attributeName="x" values="-260;-260;700" keyTimes="0;0.55;1" dur="8s" begin="13.0s" repeatCount="indefinite"/></rect>
+<rect width="5" height="224" fill="#5B4BD6"><animate attributeName="opacity" values="0.55;1;0.55" dur="4s" begin="5.0s" repeatCount="indefinite"/></rect>
+</g>
+<rect x="0.5" y="0.5" width="459" height="223" rx="13.5" fill="none" stroke="#D0D7DE"/>
+<text x="28" y="42" fill="#5B4BD6" font-size="12" letter-spacing="2">AI EVAL · DUBBING</text>
+<text x="432" y="44" fill="#59636E" font-size="18" text-anchor="end">↗</text>
+<text x="28" y="80" fill="#1F2328" font-size="24" font-weight="700">DramAdapt QA</text>
+<text x="28" y="112" fill="#59636E" font-size="15">Checks Telugu dubbing scripts line by line</text><text x="28" y="134" fill="#59636E" font-size="15">before recording. Pre-registered test; it</text><text x="28" y="156" fill="#59636E" font-size="15">came back NO-GO.</text>
+<rect x="28" y="182" width="50" height="22" rx="11" fill="#5B4BD6" fill-opacity="0.1" stroke="#5B4BD6" stroke-opacity="0.5"/><text x="53" y="197" fill="#5B4BD6" font-size="11" letter-spacing="1" text-anchor="middle">LIVE</text><rect x="86.4" y="182" width="50" height="22" rx="11" fill="#5B4BD6" fill-opacity="0.1" stroke="#5B4BD6" stroke-opacity="0.5"/><text x="112" y="197" fill="#5B4BD6" font-size="11" letter-spacing="1" text-anchor="middle">CODE</text>
+</svg>

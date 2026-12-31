@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" width="1000" height="120" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+<defs>
+<filter id="bz" x="-20%" y="-80%" width="140%" height="260%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="40" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="0" xChannelSelector="R" yChannelSelector="G"><animate attributeName="scale" values="120;0;0;120" keyTimes="0;0.12;0.9;1" dur="12s" begin="0.0s" repeatCount="indefinite" calcMode="spline" keySplines="0.15 0.85 0.3 1;0 0 1 1;0.7 0 0.85 0.15"/></feDisplacementMap></filter>
+<filter id="bg" x="-20%" y="-80%" width="140%" height="260%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.95" numOctaves="2" seed="60" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="0" xChannelSelector="R" yChannelSelector="G"><animate attributeName="scale" values="240;0;0;240" keyTimes="0;0.12;0.9;1" dur="12s" begin="0.0s" repeatCount="indefinite" calcMode="spline" keySplines="0.15 0.85 0.3 1;0 0 1 1;0.7 0 0.85 0.15"/></feDisplacementMap></filter>
+<linearGradient id="comet" x1="0" x2="1"><stop offset="0" stop-color="#9A6B14" stop-opacity="0"/><stop offset="1" stop-color="#9A6B14"/></linearGradient>
+</defs>
+<rect x="0" y="17" width="12" height="12" fill="#9A6B14"/>
+<text x="22" y="28" font-size="13" letter-spacing="3"><tspan fill="#9A6B14" font-weight="700">01</tspan><tspan fill="#59636E"> / 04</tspan></text>
+<g filter="url(#bg)" fill="#9A6B14" opacity="0" transform="translate(-3 2)"><text x="0" y="84" font-size="44" font-weight="700" letter-spacing="2">FOUNDER’S OFFICE</text><animate attributeName="opacity" values="0;0.9;0;0;0.9;0" keyTimes="0.000;0.042;0.120;0.900;0.960;1.000" dur="12s" begin="0.0s" repeatCount="indefinite"/></g>
+<g filter="url(#bz)" fill="#1F2328"><text x="0" y="84" font-size="44" font-weight="700" letter-spacing="2">FOUNDER’S OFFICE</text><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.096;0.9;1" dur="12s" begin="0.0s" repeatCount="indefinite"/></g>
+<text x="1000" y="82" fill="#59636E" font-size="13" letter-spacing="2" text-anchor="end">STRATEGY, PITCHES AND ZERO-TO-ONE EXECUTION</text>
+<rect x="0" y="104" width="1000" height="1" fill="#D8DEE4"/>
+<rect x="0" y="103" width="48" height="3" fill="#9A6B14"/>
+<rect x="-220" y="103" width="220" height="3" fill="url(#comet)">
+<animate attributeName="x" values="-220;-220;1000" keyTimes="0;0.35;1" dur="5s" begin="0.0s" repeatCount="indefinite"/></rect>
+</svg>
