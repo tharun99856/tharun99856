@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <rect width="1000" height="250" fill="#FFFFFF"/>
+
+  <g stroke="#D8DEE4" stroke-width="1">
+    <line x1="40" y1="56" x2="40" y2="250"/>
+    <line x1="960" y1="56" x2="960" y2="250"/>
+  </g>
+
+  <text x="40" y="36" fill="#59636E" font-size="13" letter-spacing="2">GITHUB.COM/THARUN99856</text>
+  <text x="960" y="36" fill="#59636E" font-size="13" letter-spacing="2" text-anchor="end">REMOTE / INDIA</text>
+  <line x1="0" y1="56" x2="1000" y2="56" stroke="#D8DEE4"/>
+
+  <rect x="40" y="86" width="14" height="14" fill="#E8590C"/>
+  <text x="66" y="128" fill="#1F2328" font-size="60" font-weight="700" letter-spacing="2">THARUN</text>
+  <text x="66" y="192" fill="#1F2328" font-size="60" font-weight="700" letter-spacing="2">RATHOD</text>
+
+  <text x="960" y="108" fill="#E8590C" font-size="22" font-weight="700" letter-spacing="1" text-anchor="end">FRONTEND /</text>
+  <text x="960" y="136" fill="#1F2328" font-size="22" font-weight="700" letter-spacing="1" text-anchor="end">FULL-STACK</text>
+  <text x="960" y="164" fill="#59636E" font-size="22" letter-spacing="1" text-anchor="end">ENGINEER</text>
+  <text x="960" y="192" fill="#59636E" font-size="13" letter-spacing="2" text-anchor="end">BUILDING IN PUBLIC</text>
+
+  <line x1="0" y1="214" x2="1000" y2="214" stroke="#D8DEE4"/>
+  <text x="40" y="238" fill="#59636E" font-size="13" letter-spacing="2">PYTHON · TYPESCRIPT · JAVASCRIPT</text>
+  <text x="960" y="238" fill="#59636E" font-size="13" letter-spacing="2" text-anchor="end">IIT ROORKEE · EE '27</text>
+</svg>
