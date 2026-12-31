@@ -31,9 +31,9 @@ TRACKS = [
     dict(slug="founders-office", name="Founder\u2019s Office",
          tagline="STRATEGY, PITCHES AND ZERO-TO-ONE EXECUTION",
          also=[("MAGGI CUSTOMS", f"{SITE}/product-studies/maggi-customs"),
-               ("Edcore MCP server", f"{GH}edcore-mcp")],
+               ("EDcore MCP server", f"{GH}edcore-mcp")],
          cards=[
-             dict(id="edcore", title="Edcore", kicker="FOUNDER \u00b7 STARTUP",
+             dict(id="edcore", title="EDcore", kicker="FOUNDER \u00b7 STARTUP",
                   body="Education platform for Indian students. Discovery, product, code, growth and the investor deck, solo.",
                   tags=["LIVE", "MCP SERVER"], href=f"{SITE}/flagship/edcore"),
              dict(id="bournvita", title="Bournvita reset", kicker="CASE COMPETITION \u00b7 3RD OF 97",
@@ -324,11 +324,11 @@ def readme():
     </td>
     <td valign="top">
       <b>I take ideas from zero to real.</b><br><br>
-      I founded <a href="https://edcore.tech">Edcore</a>, an education platform for Indian students, and run it end to end: the problem, the product, the code, the growth and the investor deck. I pitch ideas to the people who can back them, from investors at TiDES to the makers of Bro Code. When the problem is hard, I research it and build the software myself.<br><br>
+      I founded <a href="https://edcore.tech">EDcore</a>, an education platform for Indian students, and run it end to end: the problem, the product, the code, the growth and the investor deck. I pitch ideas to the people who can back them, from investors at TiDES to the makers of Bro Code. When the problem is hard, I research it and build the software myself.<br><br>
       <b>NOW</b><br>
       Open to Founder's Office, Product and AI Research roles. Remote, Bangalore or Hyderabad.<br><br>
       <b>LINKS</b><br>
-      <a href="{SITE}">Portfolio</a> ↗ · <a href="https://www.linkedin.com/in/tharun-rathod">LinkedIn</a> ↗ · <a href="https://edcore.tech">Edcore</a> ↗ · <a href="{SITE}/Tharun_Rathod_Resume_Founders_Office.pdf">Résumé</a> ↗
+      <a href="{SITE}">Portfolio</a> ↗ · <a href="https://www.linkedin.com/in/tharun-rathod">LinkedIn</a> ↗ · <a href="https://edcore.tech">EDcore</a> ↗ · <a href="{SITE}/Tharun_Rathod_Resume_Founders_Office.pdf">Résumé</a> ↗
     </td>
   </tr>
 </table>''',
