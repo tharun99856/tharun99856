@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tharun99856/tharun99856/main/assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tharun99856/tharun99856/main/assets/header-light.svg">
-  <img src="https://raw.githubusercontent.com/tharun99856/tharun99856/main/assets/header-dark.svg" width="100%" alt="Tharun Rathod. Frontend and full-stack engineer, remote.">
+  <img src="https://raw.githubusercontent.com/tharun99856/tharun99856/main/assets/header-dark.svg" width="100%" alt="Tharun Rathod. Founder's Office, Product, AI Research, Engineering. IIT Roorkee, EE '27. Open to work: remote, Bangalore or Hyderabad.">
 </picture>
 
 <br>
@@ -14,14 +14,12 @@
       <sub><b>THARUN RATHOD</b><br>IIT ROORKEE · EE '27</sub>
     </td>
     <td valign="top">
-      <b>STATUS</b><br>
-      Building <a href="https://edcore.tech">Edcore</a>, an education platform with 220+ users, and shipping research on LLM evaluation and behavioral AI.<br><br>
-      <b>BASE</b><br>
-      Remote, India<br><br>
-      <b>STACK</b><br>
-      Python · TypeScript · JavaScript · HTML · CSS · TeX · PLpgSQL · Jupyter<br><br>
+      <b>I take ideas from zero to real.</b><br><br>
+      I founded <a href="https://edcore.tech">Edcore</a>, an education platform for Indian students, and run it end to end: the problem, the product, the code, the growth and the investor deck. I pitch ideas to the people who can back them, from investors at TiDES to the makers of Bro Code. When the problem is hard, I research it and build the software myself.<br><br>
+      <b>NOW</b><br>
+      Open to Founder's Office, Product and AI Research roles. Remote, Bangalore or Hyderabad.<br><br>
       <b>LINKS</b><br>
-      <a href="https://portfolio-tharun-gray.vercel.app">Portfolio</a> ↗ · <a href="https://edcore.tech">Edcore</a> ↗ · <a href="https://portfolio-tharun-gray.vercel.app/research">Research</a> ↗ · <a href="https://portfolio-tharun-gray.vercel.app/articles">Articles</a> ↗
+      <a href="https://tharunrathod.me">Portfolio</a> ↗ · <a href="https://www.linkedin.com/in/tharun-rathod">LinkedIn</a> ↗ · <a href="https://edcore.tech">Edcore</a> ↗ · <a href="https://tharunrathod.me/Tharun_Rathod_Resume_Founders_Office.pdf">Résumé</a> ↗
     </td>
   </tr>
 </table>
@@ -34,64 +32,47 @@
   <img src="https://raw.githubusercontent.com/tharun99856/tharun99856/main/assets/rule-dark.svg" width="100%" alt="">
 </picture>
 
-## Selected Work
+## Founder's Office
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/tharun99856/rune">rune</a></b> <sub>PYTHON · 3 ★</sub><br><br>
-      An optimizing compiler that reads intent and picks the algorithm for you: heap vs sort, BFS vs Dijkstra, Kadane. It then proves the choice correct.
-    </td>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/tharun99856/dramadapt-qa">dramadapt-qa</a></b> <sub>PYTHON</sub><br><br>
-      A pre-dubbing quality gate for English to Telugu microdrama dialogue. Five automated checks plus an unstructured control, run scene by scene, with measured token cost and a human editor as the final gate.
-    </td>
-  </tr>
-</table>
+<sub>STRATEGY, PITCHES AND ZERO-TO-ONE EXECUTION · <a href="https://tharunrathod.me/#founders-office">ALL OF IT ↗</a></sub>
 
-<br>
+- **[Edcore](https://tharunrathod.me/flagship/edcore)**: education platform for Indian students. Discovery, product, build, distribution and the investor deck, solo. Pitched at TiDES, IIT Roorkee's incubator.<br><sub>[live](https://edcore.tech) · [public MCP server](https://github.com/tharun99856/edcore-mcp) for college admissions data</sub>
+- **[Bournvita: the marketing reset](https://tharunrathod.me/product-studies/bournvita-the-marketing-reset)**: 3rd place out of 97 colleges at MarkHub24. A co-built plan to win back parents after the sugar row.
+- **[KALLU × IndoBevs](https://tharunrathod.me/product-studies/kallu-indobevs)**: pitched a packaged-toddy brand to IndoBevs, the company behind Bro Code. They passed, and I wrote down why.
+- **[HELIOS: paying for satellites](https://tharunrathod.me/product-studies/helios-winter-hackathon)**: costed three ways for India to pay for satellite checks on illegal buildings, and argued against the ₹2,796 crore one.
+- **[MAGGI CUSTOMS](https://tharunrathod.me/product-studies/maggi-customs)**: a 40-page product hypothesis for Nestlé India. A modular instant-noodle range for Gen Z students.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tharun99856/tharun99856/main/assets/rule-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tharun99856/tharun99856/main/assets/rule-light.svg">
-  <img src="https://raw.githubusercontent.com/tharun99856/tharun99856/main/assets/rule-dark.svg" width="100%" alt="">
-</picture>
+## Product
 
-## More Builds
+<sub>TEARDOWNS, PROPOSALS AND PRODUCTS PEOPLE USE · <a href="https://tharunrathod.me/#product">ALL OF IT ↗</a></sub>
 
-- <b><a href="https://github.com/tharun99856/respondant.github.io">respondant.github.io</a></b> <sub>HTML · 1 ★</sub>
-- <b><a href="https://github.com/tharun99856/Oh-my-god">Oh-my-god</a></b> <sub>PYTHON</sub>
-- <b><a href="https://github.com/tharun99856/flyo">flyo</a></b>
-- <b><a href="https://github.com/tharun99856/SIP-GUARDIAN-AI-FINANCIAL-CO-PILOT">SIP-GUARDIAN-AI-FINANCIAL-CO-PILOT</a></b>
-- <b><a href="https://github.com/tharun99856/portfolio">portfolio</a></b>
+- **[Tata Neu teardown](https://tharunrathod.me/product-studies/tata-neu-product-teardown-gen-z-engagement-and)**: why students buy once on Tata Neu and go dormant for months, and two product cases to fix it.
+- **[AskFirst](https://tharunrathod.me/systems/askfirst)**: a chat agent that rescues failed cash-on-delivery orders. It asks first, confirms the exact change, and writes once.
+- **[Edit Journey](https://tharunrathod.me/product-studies/edit-journey)**: spotted a refund trap in Hyderabad Metro's QR tickets, prototyped the fix in Figma and pitched it to them.
+- **[Food delivery battle](https://tharunrathod.me/product-studies/food-delivery-battle)**: a behavioural teardown of five delivery apps, including an anchoring trick that inflated savings by ₹70.
+- **[ihateapplying](https://tharunrathod.me/ai-ml/ihateapplying)**: upload a CSV, get personalised outreach emails and DMs, push them straight to Gmail.<br><sub>[code](https://github.com/tharun99856/ihateapplying) · [live](https://ihateapplying.vercel.app)</sub>
 
-<br>
+## AI Research
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tharun99856/tharun99856/main/assets/rule-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tharun99856/tharun99856/main/assets/rule-light.svg">
-  <img src="https://raw.githubusercontent.com/tharun99856/tharun99856/main/assets/rule-dark.svg" width="100%" alt="">
-</picture>
+<sub>HOW LANGUAGE MODELS BEHAVE, AND WHEN TO TRUST THEM · <a href="https://tharunrathod.me/#research">ALL OF IT ↗</a></sub>
 
-## Research and Writing
+- **[The Capitulation Problem](https://tharunrathod.me/research/the-capitulation-problem)**: when does a language model drop a correct answer under pushback? 484 trials. Sole author.
+- **[Specialist, generalist or hybrid LLMs](https://tharunrathod.me/research/specialist-generalist-and-hybrid-llm)**: three model types compared on 75 algorithmic coding problems. Sole author.<br><sub>[paper](https://zenodo.org/records/22904509) · [code](https://github.com/tharun99856/Solving-is-not-Understanding-)</sub>
+- **[DramAdapt QA](https://tharunrathod.me/ai-ml/dramadapt-qa)**: checks Telugu dubbing scripts line by line before recording. I pre-registered the test, and it came back NO-GO.<br><sub>[code](https://github.com/tharun99856/dramadapt-qa) · [live](https://dramadapt-app.streamlit.app/)</sub>
+- **[Dual-transformer emotion recognition](https://tharunrathod.me/research/dual-transformer-cross-attention-multimodal)**: two transformers with cross-attention for multimodal emotion recognition. Co-author.
+- **[Phonological fidelity in Indo-European](https://tharunrathod.me/research/phonological-fidelity-and-convergent)**: how sounds survive across Indo-European languages. Open access on Zenodo. Sole author.
 
-Five papers on LLM evaluation and behavioral AI, indexed on the <a href="https://portfolio-tharun-gray.vercel.app/research">research page</a>. Shorter notes and build logs live under <a href="https://portfolio-tharun-gray.vercel.app/articles">articles</a>.
+## Engineering
 
-<br>
+<sub>COMPILERS, DNA STORAGE AND FULL-STACK SYSTEMS · <a href="https://tharunrathod.me/#engineering">ALL OF IT ↗</a></sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tharun99856/tharun99856/main/assets/rule-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tharun99856/tharun99856/main/assets/rule-light.svg">
-  <img src="https://raw.githubusercontent.com/tharun99856/tharun99856/main/assets/rule-dark.svg" width="100%" alt="">
-</picture>
+- **[rune](https://github.com/tharun99856/rune)**: an optimising compiler that infers the algorithm from intent and proves it correct. Heap or sort, BFS or Dijkstra, Kadane. Three backends, 115 tests.<br><sub>[demo](https://tharun99856.github.io/rune/) · [write-up](https://tharunrathod.me/flagship/rune)</sub>
+- **[genome-commit](https://github.com/tharun99856/genome-commit)**: stores a Git repository in simulated DNA and recovers it byte for byte. Built for Kiroween 2026.<br><sub>[write-up](https://tharunrathod.me/flagship/genome-commit)</sub>
+- **[IITR Nexus](https://github.com/tharun99856/IITRNEXUS)**: one campus question routed in parallel across academics, library, dining, events and notices over MCP.<br><sub>[live](https://iitrnexus.vercel.app/) · [write-up](https://tharunrathod.me/flagship/iitr-nexus)</sub>
+- **[Canopy](https://github.com/tharun99856/CANOPY-GDSC-IITR)**: maps a repository's Python and JS/TS imports through the GitHub API. No cloning, no setup.<br><sub>[live](https://canopy-gdsc-iitr.vercel.app) · [write-up](https://tharunrathod.me/flagship/canopy)</sub>
+- **[TravelChecker](https://github.com/tharun99856/TravelChecker)**: multi-modal route comparison for India, like cab to airport to flight. MCP server, REST API and dashboard.<br><sub>[write-up](https://tharunrathod.me/systems/travelchecker)</sub>
 
-## Signal
-
-| CONTRIBUTIONS (12M) | PUBLIC REPOS | STARS ON FEATURED WORK |
-| :---: | :---: | :---: |
-| **944** | **32** | **3** |
-
-<sub>Snapshot from the latest profile sync.</sub>
+<sub>Python · TypeScript · Next.js · React · MCP · PostgreSQL</sub>
 
 <br>
 
@@ -103,12 +84,8 @@ Five papers on LLM evaluation and behavioral AI, indexed on the <a href="https:/
 
 <div align="center">
 
-I take on collaborations that are meaningful and products that are useful.
+**Hiring for a founder's office, product or AI research role? Let's talk.**
 
-<a href="https://portfolio-tharun-gray.vercel.app">Portfolio</a> ↗ · <a href="https://edcore.tech">Edcore</a> ↗ · <a href="https://portfolio-tharun-gray.vercel.app/research">Research</a> ↗
-
-<br>
-
-<sub>Built by hand in Markdown and SVG. No widgets, no counters.</sub>
+<a href="https://tharunrathod.me">tharunrathod.me</a> ↗ · <a href="https://www.linkedin.com/in/tharun-rathod">LinkedIn</a> ↗ · <a href="https://tharunrathod.me/contact">Contact</a> ↗
 
 </div>
